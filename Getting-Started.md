@@ -15,6 +15,11 @@ I also recommend adding an empty parameter folder for all the guide Parameters a
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/2364075a-b9d5-4c04-bfd7-71dfedde9032)
 
+Change the color of the folder to make sure it remains super visible and easy to find.
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/8e71e601-d0d6-4508-8b1f-a9ecdbf0ceb2)
+
+
 # 2. Copying the Guide
 
 ## a. Select the Guide
@@ -76,6 +81,8 @@ Using the circle around the position adjustment deformer, scale the head only to
 ## c. Adjust color for optimal contrast
 
 By changing the multiply color to black, you can choose any color for the guide by changing the screen color for optimal contrast if it's difficult to see the guide over your art.
+
+You can also change the opacity here if you'd like it to be less visible.
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/b67b0c22-30a6-416d-89df-4e4701a80a90)
 
@@ -142,5 +149,23 @@ You can do this step before or after limiting the angles, it's easier to see the
 In order to change the depth, you'll need to edit the parameter and replace the default with the value you want. 
  
 ![DepthDefaults](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/5dbfc5e1-d509-4744-8799-5ca954ad2555)
+
+# Rigging
+
+Rigging is as simple as lining up your model art with the guide on the angles now!
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/7b256ae8-d7f8-4d4e-8ea4-9563119fba5b)
+
+I recommend adding keys to the Guide Angle X/Y rather than using the standard angle parameters, as this will ensure the guide and your model move at the same time. It makes rigging a lot simpler.
+
+Simply turn off the guide's visibility to see how the model is looking if it's in the way.
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/d246e93e-5cf6-498d-a5ab-ef0990fe5388)
+
+# Teeth Note
+
+I'm including this note here as by default the teeth are turned off;
+
+Once you get to rigging the mouth/teeth angles, set the "Guide_TeethToggle" parameter's default to .5.  Make sure the teeth line up with your model's teeth by using the shape settings for the teeth, and make any depth adjustments as you did for the rest of the face. 
 
 
