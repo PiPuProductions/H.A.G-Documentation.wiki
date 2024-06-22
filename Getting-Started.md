@@ -81,14 +81,64 @@ By changing the multiply color to black, you can choose any color for the guide 
 
 ## Matching the model art
 
-### Adjusting the head height
+### Adjusting the overall head shape
 
-Find the "Guide_Shape_Everything" parameter and select using the rightmost menu
+**Only make these edits when the Guide Angles are all set to 0, don't change things when the head is angled or you'll have lots of issues**
+Find the "Guide_Shape_Everything" parameter and select using the rightmost menu. Don't change the parameter value, it's fine to edit the default shape. The additional key at the "1" value can be used to reset the deformer if you ever need.
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/e035a2d7-600f-4a10-8c9e-806e27978e3f)
 
-This will select all the deformers necessary to move/scale the guide vertically to match the model's head.
+This will select all the deformers necessary to move/scale the entire guide. It's recommended to make larger edits, such as matching the head shape, eyebrows, nose, and lip height.
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/d983eeb8-e17c-4783-b62b-59417d37122f)
+
+![Guide_Shape_Everything](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/e6f4b260-4066-43d9-8221-27421846f49f)
+
+### Adjusting the shape details
+
+The additonal Guide_Shape parameters select different individual parts.
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/83e70fef-9fcd-4e3e-8353-9f6fde26cfc5)
+
+The topmost parameter of each section of the face is generally a parent to the lower settings, so it's recommended to fit the Guide to your model by going down the parameter list, as if you edit the lower eyelid and then try edit the overall eye shape, you'll end up moving parts you've already set.
+The closer you match the guide to your art, the easier the guide will be to use correctly.
+
+![Match Art](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/86531964-ba4e-4348-bf71-3f1171f45f34)
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/a99b412e-f7bb-4161-8aad-4f99f0e8baaf)
+
+### Choosing rotation range and options
+
+Once you've got your guide lined up, it's time to choose how far you want the head to rotate, and what rotation options you want to use.
+Specific details and examples on the rotation options can be found (link here)
+
+When choosing the angle limits it's important to consider the art you're working with. As a General rule, the nose should **never** overlap itself and the nose bridge/eyebrows should never overlap the eyes for standard art
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/3b66fff6-4487-46a2-83ce-cfc4d2514117)
+
+Another thing to consider is your hair art and how stretched it will have to be, the render order/clipping options required to rotate it with the head.
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/0a198ae4-20ce-4ef3-9ad8-c7ffb8528970)
+
+Make sure to choose a range you know you can actually rig for with the assets you have.
+
+General recommendation for most standard model art is a maximum of 20-30 degrees on X and 15-20 degrees on Y.
+
+Once you've chosen your range, edit the guide angle parameter and change the minimum and maximum.
+
+![LimitAngle](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/2c464af7-f7c5-421a-a69a-80ed7591eaff)
+
+You can also match the guide to non-symmetrical models by changing the "default" value from 0. It's difficult to match features in this case, but it's still not recommended to edit the guide shapes while the value isn't 0.
+
+
+### Adjusting Depth
+
+The individual effects of the depth options can be found (link here).
+
+You can do this step before or after limiting the angles, it's easier to see the effects when the head is fully turned to 90 degrees, but since you'll be rigging in the limited range it's helpful to do this step after limiting the angle as it will be more accurate.
+
+In order to change the depth, you'll need to edit the parameter and replace the default with the value you want. 
+ 
+![DepthDefaults](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/5dbfc5e1-d509-4744-8799-5ca954ad2555)
 
 
