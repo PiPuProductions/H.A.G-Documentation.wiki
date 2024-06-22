@@ -143,7 +143,7 @@ Guide_Depth_Teeth
 These parameters don't do anything by default. This is how a model can be customized by the user.
 By hitting "select" on one of the Shape parameters, you can select all the warp deformers that effect that area of the face.
 
-![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/1e8d93c8-e946-4edb-9016-a64e5461f5db)
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/da725e45-d8e7-4fa0-822d-f40f5c4ccc6d)
 
 **The face must not be at an angle for this to work correctly, only edit these shapes when the face angles are at 0**
 
