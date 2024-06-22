@@ -148,5 +148,5 @@ By hitting "select" on one of the Shape parameters, you can select all the warp 
 
 As you can see, when the angle changes, our edited eyes keep their shape.
 
-It's alright to change the default position of the deformer, as everything is keyed you can copy the default shape from the remaining key with "control+shift+C" and paste it to your shape with "control+shift+V".
+It's alright to change the default position of the deformer, as everything is keyed you can copy the original shape from the remaining key with "control+shift+C" and paste it to your shape with "control+shift+V" in case you ever need to reset it.
 
