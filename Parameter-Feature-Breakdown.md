@@ -25,6 +25,9 @@ You can even match the guide to a 3/4ths or non symmetrical model by changing th
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/71c8cba3-af70-4bbf-86ee-00068535146d)
 
+## Guide SwitchXY
+
+Switches the rotation order of X/Y
 
 Guide AngleX/Y when 'Guide SwitchXY' is 0
 
@@ -33,6 +36,10 @@ Guide AngleX/Y when 'Guide SwitchXY' is 0
 Guide AngleX/Y when 'Guide SwitchXY' is 1
 
 ![Guide_SwitchXY_1](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/45071fba-6983-4969-9cda-bbfbf7a8243b)
+
+## Guide Switch_Triangle
+
+Makes tilt (Angle Z) relative to the head rotation
 
 Guide AngleZ when 'Guide Switch_Triangle" is 0
 
