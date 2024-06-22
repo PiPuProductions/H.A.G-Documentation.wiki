@@ -3,9 +3,9 @@
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/fe4005f2-edfd-4ce1-81ad-4796830e9990)
 
 In your model file, I recommend organizing all your model files under;
-1. A single rotation deformer
-2. All params in folders
-3. All model "parts" in a single folder
+a. A single rotation deformer
+b. All params in folders
+c. All model "parts" in a single folder
 
 This will help you stay organized and make removing any guide files much easier.
 
@@ -17,7 +17,7 @@ I also recommend adding an empty parameter folder for all the guide Parameters a
 
 # 2. Copying the Guide
 
-## 1. Select the Guide
+## a. Select the Guide
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/b6a39bf1-b9ac-4085-9417-5a6a81e85c03)
 
@@ -27,7 +27,7 @@ Select ALL guide parts using the parent folder. It may take a minute depending o
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/5b4c55e0-dcfa-4ebd-b3f1-67277316ba83)
 
 
-## 2. Copy and Paste
+## b. Copy and Paste
 
 Hit Control + C to copy everything you've selected.
 
@@ -37,7 +37,7 @@ Select the empty Parts folder you created earlier in your model file, and hit Co
 
 All the guide files will stay in the parts folder you created, keeping things nice and organized.
 
-## 3. Organize the Parameters
+## c. Organize the Parameters
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/80972644-fe62-4f28-990e-3a8f419fab45)
 
@@ -46,7 +46,7 @@ There are a number of guide parameters, I recommend leaving everything below the
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/1d8d7ccc-243b-4d33-a12b-a7882938936c)
  
 
-## 4. Close the Guide file
+## d. Close the Guide file
 
 Now that you've copied the file, there's no reason to keep the original guide file open. Don't save any changes
 
@@ -81,7 +81,7 @@ By changing the multiply color to black, you can choose any color for the guide 
 
 ## 4. Matching the model art
 
-### 4.a Adjusting the overall head shape
+### a. Adjusting the overall head shape
 
 **Only make these edits when the Guide Angles are all set to 0, don't change things when the head is angled or you'll have lots of issues**
 Find the "Guide_Shape_Everything" parameter and select using the rightmost menu. Don't change the parameter value, it's fine to edit the default shape. The additional key at the "1" value can be used to reset the deformer if you ever need.
@@ -94,7 +94,7 @@ This will select all the deformers necessary to move/scale the entire guide. It'
 
 ![Guide_Shape_Everything](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/e6f4b260-4066-43d9-8221-27421846f49f)
 
-### 4.b Adjusting the shape details
+### b. Adjusting the shape details
 
 The additonal Guide_Shape parameters select different individual parts.
 
@@ -107,7 +107,7 @@ The closer you match the guide to your art, the easier the guide will be to use 
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/a99b412e-f7bb-4161-8aad-4f99f0e8baaf)
 
-### 4.c Choosing rotation range and options
+### c. Choosing rotation range and options
 
 Once you've got your guide lined up, it's time to choose how far you want the head to rotate, and what rotation options you want to use.
 Specific details and examples on the rotation options can be found (link here)
@@ -131,7 +131,7 @@ Once you've chosen your range, edit the guide angle parameter and change the min
 You can also match the guide to non-symmetrical models by changing the "default" value from 0. It's difficult to match features in this case, but it's still not recommended to edit the guide shapes while the value isn't 0.
 
 
-### 4.d Adjusting Depth
+### d. Adjusting Depth
 
 The individual effects of the depth options can be found (link here).
 
