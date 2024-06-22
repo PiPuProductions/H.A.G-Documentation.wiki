@@ -112,6 +112,8 @@ The closer you match the guide to your art, the easier the guide will be to use 
 Once you've got your guide lined up, it's time to choose how far you want the head to rotate, and what rotation options you want to use.
 Specific details and examples on the rotation options can be found in the [Angle Options overview page](https://github.com/PiPuProductions/H.A.G-Documentation/wiki/Parameter-Feature-Breakdown#guide_angleoptions).
 
+**Beware of using the TriAngle option. It will take three times as long as rigging a regular head, if you are lucky. Even with the guide, it's still pain.**
+
 When choosing the angle limits it's important to consider the art you're working with. As a General rule, the nose should **never** overlap itself and the nose bridge/eyebrows should never overlap the eyes for standard art
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/3b66fff6-4487-46a2-83ce-cfc4d2514117)
