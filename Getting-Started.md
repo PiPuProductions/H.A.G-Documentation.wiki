@@ -53,35 +53,35 @@ Now that you've copied the file, there's no reason to keep the original guide fi
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/b1f5aac9-2f3c-4148-bfaa-e7d68f536d66)
 
 
-# Adjusting the H.A.G. to your model
+# 3. Adjusting the H.A.G. to your model
 
 Live2D Automatically creates a deformer to adjust the position of the copied files
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/d9c5e2d2-eb0e-4f76-a903-031045aed284)
 
-## 1. Line up the neck
+## a. Line up the neck
 
 The deformer of position adjusting is located where the neck joint should be; this is where the head rotates around.
 Usually, this is just above or on the lip-line.
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/d6134dcf-7ccc-46bc-98ba-a388e9dd8122)
 
-## 2. Scale the head
+## b. Scale the head
 
 Using the circle around the position adjustment deformer, scale the head only to match the horizontal width of your model, we'll adjust the chin and the top of the head later.
 **Do not move the head position adjuster down to make it match**
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/3a607713-f08b-4ee8-b5c8-66da7ede9a45)
 
-## 3. Adjust color for optimal contrast
+## c. Adjust color for optimal contrast
 
 By changing the multiply color to black, you can choose any color for the guide by changing the screen color for optimal contrast if it's difficult to see the guide over your art.
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/b67b0c22-30a6-416d-89df-4e4701a80a90)
 
-## 4. Matching the model art
+## d. Matching the model art
 
-### a. Adjusting the overall head shape
+### i. Adjusting the overall head shape
 
 **Only make these edits when the Guide Angles are all set to 0, don't change things when the head is angled or you'll have lots of issues**
 Find the "Guide_Shape_Everything" parameter and select using the rightmost menu. Don't change the parameter value, it's fine to edit the default shape. The additional key at the "1" value can be used to reset the deformer if you ever need.
@@ -94,7 +94,7 @@ This will select all the deformers necessary to move/scale the entire guide. It'
 
 ![Guide_Shape_Everything](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/e6f4b260-4066-43d9-8221-27421846f49f)
 
-### b. Adjusting the shape details
+### ii. Adjusting the shape details
 
 The additonal Guide_Shape parameters select different individual parts.
 
@@ -107,7 +107,7 @@ The closer you match the guide to your art, the easier the guide will be to use 
 
 ![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/a99b412e-f7bb-4161-8aad-4f99f0e8baaf)
 
-### c. Choosing rotation range and options
+### iii. Choosing rotation range and options
 
 Once you've got your guide lined up, it's time to choose how far you want the head to rotate, and what rotation options you want to use.
 Specific details and examples on the rotation options can be found (link here)
@@ -131,7 +131,7 @@ Once you've chosen your range, edit the guide angle parameter and change the min
 You can also match the guide to non-symmetrical models by changing the "default" value from 0. It's difficult to match features in this case, but it's still not recommended to edit the guide shapes while the value isn't 0.
 
 
-### d. Adjusting Depth
+### iv. Adjusting Depth
 
 The individual effects of the depth options can be found (link here).
 
