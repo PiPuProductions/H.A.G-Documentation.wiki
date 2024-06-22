@@ -110,7 +110,7 @@ The closer you match the guide to your art, the easier the guide will be to use 
 ### iii. Choosing rotation range and options
 
 Once you've got your guide lined up, it's time to choose how far you want the head to rotate, and what rotation options you want to use.
-Specific details and examples on the rotation options can be found (link here)
+Specific details and examples on the rotation options can be found in the [Angle Options overview page](https://github.com/PiPuProductions/H.A.G-Documentation/wiki/Parameter-Feature-Breakdown#guide_angleoptions).
 
 When choosing the angle limits it's important to consider the art you're working with. As a General rule, the nose should **never** overlap itself and the nose bridge/eyebrows should never overlap the eyes for standard art
 
@@ -133,7 +133,7 @@ You can also match the guide to non-symmetrical models by changing the "default"
 
 ### iv. Adjusting Depth
 
-The individual effects of the depth options can be found in the[( Depth Options Breakdown)](https://github.com/PiPuProductions/H.A.G-Documentation/wiki/Parameter-Feature-Breakdown#guide_depthoptions).
+The individual effects of the depth options can be found in the [Depth Options Breakdown](https://github.com/PiPuProductions/H.A.G-Documentation/wiki/Parameter-Feature-Breakdown#guide_depthoptions).
 
 You can do this step before or after limiting the angles, it's easier to see the effects when the head is fully turned to 90 degrees, but since you'll be rigging in the limited range it's helpful to do this step after limiting the angle as it will be more accurate.
 
