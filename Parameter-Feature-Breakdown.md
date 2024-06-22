@@ -15,7 +15,16 @@ Guide_AmplifyDepth scales the face profile, making it longer or shorter (flatter
 
 
 # Guide_AngleOptions
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/9200f2d7-b54e-4250-8201-a1724457c9fe)
+
 Angle Options include the guide's head angle controls, as well as some sliders that effect the behavior of the controls.
+
+All the head angle parameter values reflect a rotational degree, for example -90 degrees on X is actually a 90 degree rotation. This allows you to choose a precise rotation limit by changing the guide parameters minimum and maximum.
+You can even match the guide to a 3/4ths or non symmetrical model by changing the default value.
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/71c8cba3-af70-4bbf-86ee-00068535146d)
+
 
 Guide AngleX/Y when 'Guide SwitchXY' is 0
 
@@ -35,6 +44,7 @@ Guide AngleZ when 'Guide Switch_Triangle" is 1
 
 Guide_TeethToggle is included in this section for convenience
 At 0, no teeth are visible, at .5, the teeth and the head are visible, and at 1, only the teeth are visible
+
 ![Guide_TeethToggle](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/caa1f90a-4177-4343-8d37-b43ca58cd20c)
 
 Guide_JawOpen_Teeth opens the jaw/teeth providing 3D reference for the internal mouth when the jaw is open.
@@ -44,6 +54,9 @@ Guide_JawOpen_Teeth opens the jaw/teeth providing 3D reference for the internal 
 
 
 # Guide_DepthOptions 
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/7b5168d1-fcff-46f0-948a-bdc0fe1037a7)
+
 Depth Options Controls individual depths of sections of the face as shown in the gifs
 
 Guide_Depth_Eyes
@@ -121,3 +134,22 @@ Guide_Depth_EarTip
 Guide_Depth_Teeth
 
 ![Guide_Depth_Teeth](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/d265b7cb-0dbf-443b-8725-5fbe48b4e636)
+
+
+# Guide_DetailedShapes
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/08922606-9569-4a0c-986d-8b19f33d4a15)
+
+These parameters don't do anything by default. This is how a model can be customized by the user.
+By hitting "select" on one of the Shape parameters, you can select all the warp deformers that effect that area of the face.
+
+![image](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/1e8d93c8-e946-4edb-9016-a64e5461f5db)
+
+**The face must not be at an angle for this to work correctly, only edit these shapes when the face angles are at 0**
+
+![ShapeEdits](https://github.com/PiPuProductions/H.A.G-Documentation/assets/132526451/a9b39559-b36b-4fac-bf45-9447fc3b2f21)
+
+As you can see, when the angle changes, our edited eyes keep their shape.
+
+It's alright to change the default position of the deformer, as everything is keyed you can copy the default shape from the remaining key with "control+shift+C" and paste it to your shape with "control+shift+V".
+
