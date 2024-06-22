@@ -133,7 +133,7 @@ You can also match the guide to non-symmetrical models by changing the "default"
 
 ### iv. Adjusting Depth
 
-The individual effects of the depth options can be found (link here).
+The individual effects of the depth options can be found in the[( Depth Options Breakdown)](https://github.com/PiPuProductions/H.A.G-Documentation/wiki/Parameter-Feature-Breakdown#guide_depthoptions).
 
 You can do this step before or after limiting the angles, it's easier to see the effects when the head is fully turned to 90 degrees, but since you'll be rigging in the limited range it's helpful to do this step after limiting the angle as it will be more accurate.
 
